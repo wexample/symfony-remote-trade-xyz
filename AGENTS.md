@@ -3,10 +3,8 @@ agent configuration under `.wex/`.
 
 ## Documentation
 
-Read `.wex/knowledge/built/en/`, which is the rendered prose. What it is built from —
-templates beside it, or records of `.wex/data/knowledge/` — is not meant to be read
-directly, and a change made under `built/` is lost at the next build. Write a page with
-`wex app::knowledge/write`, change one with `wex app::knowledge/edit`.
+Read `.wex/knowledge/built/en/`, which is the rendered prose. The `.md.j2` files above it
+are the templates it is built from, and are not meant to be read directly.
 
 ## If `wex` is installed
 
