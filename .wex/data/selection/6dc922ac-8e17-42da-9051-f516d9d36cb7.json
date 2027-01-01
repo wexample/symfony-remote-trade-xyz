@@ -1,0 +1,5 @@
+{
+    "title": "Project files",
+    "patterns": "**\n!.git/**\n!.wex/**",
+    "date_created": "2027-01-01T09:58:44+00:00"
+}
