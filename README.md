@@ -1,6 +1,6 @@
 # symfony-remote-trade-xyz
 
-Version: 2.0.0
+Version: 2.0.1
 
 What trade.xyz publishes of its markets at Hyperliquid, as a symfony-remote: the splits of the shares and the other events it closes a market for, told beforehand
 
